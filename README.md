@@ -69,7 +69,7 @@ cd /path/to/birdbuddy-downloader
 ```
 
 ### 2. Set Up Virtual Environment
-Create and activate a Python virtual environment:
+Create and activate a Python virtual environment (Python 3.12 or newer):
 ```bash
 python3 -m venv venv
 source venv/bin/activate
