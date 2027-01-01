@@ -53,7 +53,7 @@ birdbuddy-downloader/
 
 ## 3. Python Environment & Setup
 
-- **Python Version**: Python 3.10+ (Tested on Python 3.14)
+- **Python Version**: Python 3.12+ (required by the pinned NumPy; the container uses Python 3.14)
 - **Virtual Environment**: `./venv/`
 - **Execution Rule**: Always execute Python commands using the virtual environment interpreter:
   ```bash
@@ -61,6 +61,8 @@ birdbuddy-downloader/
   ```
 
 ### Dependencies
+Versions are pinned exactly in `requirements.txt` and in the model-builder stage of `Containerfile`. Bump the pins to update the container; otherwise cached build layers keep the old versions.
+
 - `pybirdbuddy`: Unofficial GraphQL client for Bird Buddy.
 - `python-dotenv`: Environment variable loading from `.env`.
 - `piexif` & `pillow`: EXIF manipulation and image handling.
